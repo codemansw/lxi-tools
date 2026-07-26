@@ -299,6 +299,7 @@ instruments:
 | Keysight Technologies DMM L4411A  | [discover+scpi]            |                               |
 | Keysight Technologies MSO-X 3024T | [discover+scpi+screenshot] |                               |
 | Keysight Technologies MSO-X 6004A | [discover+scpi+screenshot] |                               |
+| Keysight Technologies AC6800B     | [discover+scpi]            |                               |
 | Kikusui Electronics PMX35-3A      | [discover+scpi]            |                               |
 | LeCroy WavePro ZI-a               | [discover+scpi+screenshot] |                               |
 | Rigol Technologies DG1062Z        | [discover+scpi+screenshot] |                               |
